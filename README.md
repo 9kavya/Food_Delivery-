@@ -79,7 +79,8 @@ Make sure to run the [Food Delivery Backend API](#) (Spring Boot, Node, etc.) se
 
 ## 🙏 Credits
 
-Developed by [Vishal Tinani](https://github.com/Tinanivishal)
+Developed by Kavya Shree 
+
 
 ---
 
